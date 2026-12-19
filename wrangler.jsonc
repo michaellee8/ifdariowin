@@ -1,0 +1,14 @@
+{
+  "name": "ifdariowin",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "ifdario.win", "custom_domain": true }],
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./dist",
+    "run_worker_first": ["/congress-location.json"],
+  },
+  // No invocation logs or traces for visitor location lookups.
+  "observability": { "enabled": false },
+}

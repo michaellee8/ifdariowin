@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+playwright-report/
+test-results/
+.env*
+*.log
+.DS_Store
+src/room/apartment.glb
+scripts/room/atlas.npy
+scripts/room/*.jpg
